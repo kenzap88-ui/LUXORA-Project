@@ -1,0 +1,43 @@
+.hero {
+  height: 90vh;
+  background: 
+  
+    url("https://i.pinimg.com/1200x/1b/0d/e1/1b0de13ac5e76759ac7fd05e6cb1372d.jpg")
+      no-repeat center center/cover;
+
+  display: flex;
+  align-items: center;
+  padding-left: 80px;
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  color: #6b4f3b;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.hero-text p {
+  font-size: 18px;
+  color: #8a6f5a;
+  margin-bottom: 25px;
+}
+
+.hero-text button {
+  padding: 12px 30px;
+  background-color: #b08968;
+  color: rgb(252, 250, 250);
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.hero-text button:hover {
+  background-color: #9c7a5a;
+}

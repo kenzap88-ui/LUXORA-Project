@@ -1,0 +1,178 @@
+
+.cart-container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #f8f3ef; /* same as navbar bg */
+  border: 1px solid #e6ddd6;
+  border-radius: 8px;
+  font-family: "Segoe UI", sans-serif;
+  color: #4a3a2f;
+}
+
+.cart-title {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 1.5rem;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #fff;
+  border: 1px solid #e6ddd6;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.cart-image img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.cart-info {
+  flex: 1;
+  margin-left: 16px;
+  text-align: left;
+}
+
+.cart-info h3 {
+  font-size: 18px;
+  margin-bottom: 4px;
+}
+
+.cart-info p {
+  font-size: 16px;
+  color: #6b4f3b;
+}
+
+.remove-btn {
+  background-color: #d37676;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.remove-btn:hover {
+  background-color: #e63939;
+}
+
+.cart-summary {
+  text-align: center;
+  margin-top: 1.5rem;
+}
+
+.total-price {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.checkout-btn {
+  background-color: #6b4f3b;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.checkout-btn:hover {
+  background-color: #b08968;
+}
+
+.empty-cart {
+  text-align: center;
+  font-size: 18px;
+  margin: 2rem 0;
+}
+
+
+
+/* ===== Quantity Buttons ===== */
+.qty-buttons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* Number in middle */
+.qty-number {
+  min-width: 40px;
+  text-align: center;
+  font-weight: 600;
+  color: #6b4f3b;
+  font-size: 16px;
+}
+
+/* Buttons */
+.qty-buttons button {
+  width: 35px;
+  height: 35px;
+  border-radius: 10px;
+  border: 1px solid #c59d5f;
+  background-color: #f8f3ef;
+  color: #6b4f3b;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+/* Hover */
+.qty-buttons button:hover {
+  background-color: #c59d5f;
+  color: white;
+  transform: scale(1.05);
+}
+
+/* Click effect */
+.qty-buttons button:active {
+  transform: scale(0.95);
+}
+
+/* Disabled look */
+.qty-buttons button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+/* 
+.checkout-link {
+  display: inline-block;
+  padding: 12px 26px;
+  border: 2px solid #b08968;
+  color: #b08968;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.checkout-link:hover {
+  background: #b08968;
+  color: white;
+} */
+
+
+.checkout-link {
+  display: inline-block;
+  background: #b08968; /* LUXORA gold */
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.2s;
+}
+.checkout-link:hover {
+  background: #a17650;
+}

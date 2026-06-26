@@ -1,0 +1,88 @@
+/* ===== PAGE CONTAINER ===== */
+.order-details {
+    padding: 40px;
+    background: #f8f3ef;
+    min-height: 100vh;
+    font-family: "Segoe UI", sans-serif;
+    color: #4a3a2f;
+}
+
+.order-details h2 {
+    color: #6b4f3b;
+    margin-bottom: 5px;
+}
+
+.order-details p {
+    margin-bottom: 20px;
+    color: #7a6a5f;
+}
+
+/* ===== INFO BOXES ===== */
+.customer-box,
+.summary-box,
+.products-box {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e6ddd6;
+}
+
+.customer-box h3,
+.summary-box h3,
+.products-box h3 {
+    color: #6b4f3b;
+    margin-bottom: 15px;
+}
+
+/* ===== CUSTOMER TEXT ===== */
+.customer-box p {
+    margin: 6px 0;
+    font-size: 15px;
+}
+
+/* ===== ORDER SUMMARY ===== */
+.summary-box p {
+    margin: 6px 0;
+}
+
+.summary-box h4 {
+    margin-top: 10px;
+    color: #b08968;
+    font-size: 18px;
+}
+
+/* ===== PRODUCTS ===== */
+.product-row {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 15px 0;
+    border-bottom: 1px solid #f0e8e2;
+}
+
+.product-row:last-child {
+    border-bottom: none;
+}
+
+/* ===== PRODUCT IMAGE ===== */
+.product-row img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #e6ddd6;
+}
+
+/* ===== PRODUCT TEXT ===== */
+.product-row h4 {
+    margin: 0;
+    color: #4a3a2f;
+}
+
+.product-row p {
+    margin: 3px 0;
+    font-size: 14px;
+    color: #7a6a5f;
+}

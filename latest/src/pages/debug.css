@@ -1,0 +1,23 @@
+.debug-container {
+  padding: 40px;
+  background: #f8f3ef;
+  min-height: 100vh;
+  font-family: "Segoe UI";
+  text-align: left;
+  margin: 0;
+}
+
+.debug-box {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+pre {
+  background: #fafafa;
+  padding: 10px;
+  border-radius: 8px;
+  overflow-x: auto;
+}

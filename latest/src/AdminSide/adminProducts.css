@@ -1,0 +1,226 @@
+/* =========================
+   ADMIN PRODUCTS PAGE
+========================= */
+
+.admin-products {
+  padding: 40px;
+  background: #f8f5f2;
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.admin-products h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-weight: 600;
+  color: #3e2f27;
+  letter-spacing: 1px;
+}
+
+/* =========================
+   FORM SECTION
+========================= */
+
+.admin-form {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.admin-form input {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  outline: none;
+  min-width: 180px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.admin-form input:focus {
+  border-color: #c9a34e;
+  box-shadow: 0 0 5px rgba(201, 163, 78, 0.3);
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.admin-form button {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+/* Add / Update Button */
+.admin-form button:first-of-type {
+  background: #3e2f27;
+  color: white;
+}
+
+.admin-form button:first-of-type:hover {
+  background: #c9a34e;
+  color: #3e2f27;
+}
+
+/* Cancel Button */
+.admin-form button:last-of-type {
+  background: #ddd;
+  color: #333;
+}
+
+.admin-form button:last-of-type:hover {
+  background: #bbb;
+}
+
+/* =========================
+   TABLE SECTION
+========================= */
+
+.product-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+}
+
+.product-table thead {
+  background: #c9a34e;
+  color: #3e2f27;
+}
+
+.product-table th,
+.product-table td {
+  padding: 14px;
+  text-align: center;
+}
+
+.product-table th {
+  font-weight: 600;
+}
+
+.product-table tbody tr {
+  border-bottom: 1px solid #eee;
+  transition: 0.2s;
+}
+
+.product-table tbody tr:hover {
+  background: #f9f3e8;
+}
+
+.product-table td {
+  font-size: 14px;
+}
+
+/* =========================
+   ACTION BUTTONS
+========================= */
+
+.product-table button {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+  margin: 0 5px;
+  transition: 0.3s;
+}
+
+/* Edit Button */
+.product-table button:first-of-type {
+  background: #3e2f27;
+  color: white;
+}
+
+.product-table button:first-of-type:hover {
+  background: #c9a34e;
+  color: #3e2f27;
+}
+
+/* Delete Button */
+.product-table button:last-of-type {
+  background: #e74c3c;
+  color: white;
+}
+
+.product-table button:last-of-type:hover {
+  background: #c0392b;
+}
+
+/* =========================
+   EMPTY STATE
+========================= */
+
+.product-table td[colspan="4"] {
+  padding: 30px;
+  font-style: italic;
+  color: #777;
+}
+
+
+.product-thumb {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #eee;
+}
+
+.admin-search {
+  text-align: center;
+  margin: 15px 0;
+}
+
+.admin-search input {
+  width: 260px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  outline: none;
+}
+
+.admin-search input:focus {
+  border-color: #c59d5f;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.pagination button {
+  padding: 8px 14px;
+  border: none;
+  background: #e6d3c4;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.pagination button:hover {
+  background: #d2b8a3;
+}
+
+.pagination button.active {
+  background: #b08968;
+  color: white;
+}
+
+.pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

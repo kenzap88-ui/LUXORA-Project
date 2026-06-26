@@ -1,0 +1,73 @@
+/* ===== PAGE ===== */
+.wishlist-container {
+  padding: 30px 50px;
+  background: #f8f3ef;
+  min-height: 80vh;
+}
+
+.wishlist-title {
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 30px;
+  color: #6b4f3b;
+  letter-spacing: 1px;
+}
+
+/* ===== GRID ===== */
+.wishlist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+/* ===== CARD ===== */
+.wishlist-card {
+  background: white;
+  border-radius: 14px;
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+  text-align: center;
+  transition: 0.25s;
+}
+
+.wishlist-card:hover {
+  transform: translateY(-4px);
+}
+
+/* ===== IMAGE SMALLER ===== */
+.wishlist-image {
+  width: 100%;
+  height: 160px;          /* 👈 smaller image */
+  object-fit: contain;    /* 👈 keeps jewellery visible */
+  background: #faf7f5;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+/* ===== DETAILS ===== */
+.wishlist-details h4 {
+  font-size: 15px;
+  color: #4a3a2f;
+  margin-top: 10px;
+}
+
+.price {
+  color: #b08968;
+  font-weight: 600;
+  margin: 6px 0;
+}
+
+/* ===== BUTTON ===== */
+.remove-btn {
+  border: none;
+  padding: 6px 14px;
+  background: #b08968;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.remove-btn:hover {
+  background: #9c6f4f;
+}

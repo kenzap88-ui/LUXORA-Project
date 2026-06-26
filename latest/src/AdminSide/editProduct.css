@@ -1,0 +1,139 @@
+.edit-product-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f8f3ef;
+  padding: 40px 20px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.edit-product-card {
+  width: 100%;
+  max-width: 520px;
+  background: #fff;
+  border: 1px solid #e6ddd6;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+  padding: 32px 28px;
+}
+
+.edit-product-card h2 {
+  text-align: center;
+  color: #6b4f3b;
+  margin-bottom: 26px;
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.edit-product-form {
+  width: 100%;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #6b4f3b;
+  margin-bottom: 7px;
+  letter-spacing: 0.3px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #e6ddd6;
+  border-radius: 8px;
+  background: #fff;
+  color: #4a3a2f;
+  font-size: 14px;
+  font-family: "Segoe UI", sans-serif;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #a38f81;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #b08968;
+  box-shadow: 0 0 0 3px rgba(176, 137, 104, 0.15);
+}
+
+.form-group textarea {
+  min-height: 100px;
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.update-btn,
+.cancel-btn {
+  border: none;
+  border-radius: 8px;
+  padding: 11px 20px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.update-btn {
+  background: #b08968;
+  color: white;
+}
+
+.update-btn:hover {
+  background: #9c7253;
+}
+
+.cancel-btn {
+  background: #e6ddd6;
+  color: #4a3a2f;
+}
+
+.cancel-btn:hover {
+  background: #d8cbc1;
+}
+
+@media (max-width: 600px) {
+  .edit-product-page {
+    padding: 20px 14px;
+  }
+
+  .edit-product-card {
+    padding: 24px 18px;
+    border-radius: 12px;
+  }
+
+  .edit-product-card h2 {
+    font-size: 24px;
+    margin-bottom: 22px;
+  }
+
+  .button-group {
+    flex-direction: column;
+  }
+
+  .update-btn,
+  .cancel-btn {
+    width: 100%;
+  }
+}

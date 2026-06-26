@@ -1,0 +1,126 @@
+.admin-users {
+  padding: 30px;
+  background: #f8f3ef;
+  min-height: 100vh;
+}
+
+.admin-users h2 {
+  margin-bottom: 20px;
+  color: #3e2c2c;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 15px;
+  text-align: left;
+}
+
+th {
+  background: #c8a97e;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background: #faf6f1;
+}
+
+button {
+  background: #b08968;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #8c6b4f;
+}
+
+/* STATUS TEXT */
+.active {
+  color: green;
+  font-weight: 500;
+}
+
+.blocked {
+  color: red;
+  font-weight: 500;
+}
+
+/* BLOCK BUTTON */
+.block-btn {
+  background: #e74c3c;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.block-btn:hover {
+  background: #c0392b;
+}
+
+/* UNBLOCK BUTTON */
+.unblock-btn {
+  background: #2ecc71;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.unblock-btn:hover {
+  background: #27ae60;
+}
+
+/* Action buttons spacing */
+.action-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.pagination button {
+  background: #b08968;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.users-top {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.users-search {
+  padding: 10px 14px;
+  width: 280px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+.users-search:focus {
+  outline: none;
+  border-color: #b08968;
+}

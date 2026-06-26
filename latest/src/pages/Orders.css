@@ -1,0 +1,139 @@
+/* ================= BASE PAGE ================= */
+.orders-container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: "Segoe UI", sans-serif;
+  color: #3b2f2f;
+}
+
+.orders-container h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 25px;
+  color: #b08968;
+  letter-spacing: 1px;
+}
+
+/* ================= STATUS TEXT ================= */
+.orders-status {
+  text-align: center;
+  margin-top: 80px;
+  font-size: 20px;
+  color: #b08968;
+}
+
+/* ================= ORDER CARD ================= */
+.order-card {
+  background: #fff8f0;
+  border: 1px solid #f0e0d6;
+  border-radius: 14px;
+  padding: 18px 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  transition: 0.25s ease;
+}
+
+.order-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(176, 137, 104, 0.15);
+}
+
+/* ================= HEADER ================= */
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #f0e0d6;
+  margin-bottom: 12px;
+}
+
+.order-header p {
+  font-size: 14px;
+  margin: 4px 0;
+}
+
+.order-header strong {
+  color: #8f6a4f;
+}
+
+.status {
+  padding: 4px 10px;
+  border-radius: 20px;
+  background: #b08968;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* ================= ADDRESS ================= */
+.order-address {
+  background: #fff;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #f0e0d6;
+  margin-bottom: 15px;
+  font-size: 14px;
+  color: #5a4a42;
+}
+
+.order-address strong {
+  color: #8f6a4f;
+}
+
+/* ================= PRODUCTS ================= */
+.order-products {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* SINGLE ITEM */
+.order-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: #ffffff;
+  border: 1px solid #f0e0d6;
+  padding: 10px;
+  border-radius: 12px;
+  transition: 0.2s ease;
+}
+
+.order-item:hover {
+  background: #fffaf5;
+}
+
+.order-item img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid #eee;
+}
+
+/* ITEM TEXT */
+.order-item h4 {
+  margin: 0;
+  font-size: 15px;
+  color: #3b2f2f;
+}
+
+.order-item p {
+  margin: 3px 0 0;
+  font-size: 13px;
+  color: #7a665c;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .order-header {
+    flex-direction: column;
+  }
+
+  .order-item {
+    flex-direction: row;
+  }
+}

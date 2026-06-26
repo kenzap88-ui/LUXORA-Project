@@ -1,0 +1,88 @@
+.footer {
+  background-color: #efe4dc;
+  color: #5a4638;
+  padding-top: 60px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+  padding: 0 60px 50px 60px;
+}
+
+.footer-section h3 {
+  margin-bottom: 15px;
+  color: #6b4f3b;
+}
+
+.footer-logo {
+  font-size: 26px;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+  color: #6b4f3b;
+}
+
+.footer-section p {
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.footer-section ul li:hover {
+  color: #b08968;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.social-icons svg:hover {
+  color: #b08968;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid #e0d6cf;
+  font-size: 13px;
+  background-color: #f8f3ef;
+}
+/* Make footer links look like normal text */
+.footer-link {
+  text-decoration: none; /* removes underline */
+  color: inherit;        /* uses the same color as parent text */
+  cursor: pointer;       /* shows pointer on hover */
+  transition: color 0.2s;
+}
+
+.footer-link:hover {
+  color: #b08968; /* optional hover color, matches your theme */
+}
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .footer-container {
+    grid-template-columns: 1fr; /* stack sections vertically */
+    text-align: center;
+  }
+  
+  .social-icons {
+    justify-content: center; /* center social icons on mobile */
+  }
+}

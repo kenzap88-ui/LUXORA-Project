@@ -1,0 +1,1001 @@
+{
+  "products": [
+    {
+      "name": "Gold Ring Classic",
+      "category": "rings",
+      "price": 1500,
+      "image": "https://i.pinimg.com/736x/7b/6e/e8/7b6ee8ac63548c1c8f4e80f33cb91b3c.jpg",
+      "description": "22k gold elegant ring",
+      "stock": 12,
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "name": "Diamond Earrings",
+      "category": "earrings",
+      "price": 2200,
+      "image": "https://i.pinimg.com/736x/20/bb/62/20bb62dc5774f26d994fc08bc49cb91d.jpg",
+      "description": "Classic diamond earrings",
+      "stock": 0
+    },
+    {
+      "id": "5",
+      "name": "Diamond Ring Shine",
+      "category": "rings",
+      "price": 2500,
+      "image": "https://i.pinimg.com/736x/f6/88/a6/f688a6ac9456a99bcd94b4bb9c534245.jpg",
+      "description": "Diamond studded ring",
+      "stock": 6
+    },
+    {
+      "id": "6",
+      "name": "Pearl Earrings",
+      "category": "earrings",
+      "price": 1800,
+      "image": "https://i.pinimg.com/736x/8f/bd/4a/8fbd4a241939b25382fb9b0a7e37e690.jpg",
+      "description": "White pearl earrings",
+      "stock": 8
+    },
+    {
+      "id": "7",
+      "name": "Gold Chain Necklace",
+      "category": "necklace",
+      "price": 1500,
+      "image": "https://i.pinimg.com/736x/15/8b/51/158b5131a648a6b42e2d36262be4a755.jpg",
+      "description": "22k gold chain",
+      "stock": 2
+    },
+    {
+      "id": "8",
+      "name": "Gold Bracelet",
+      "category": "bracelets",
+      "price": 1800,
+      "image": "https://i.pinimg.com/736x/02/45/1e/02451e89696d9f3081ac3de6e8b12952.jpg",
+      "description": "22k gold bracelet",
+      "stock": 7
+    },
+    {
+      "id": "9",
+      "name": "Rose Gold Ring",
+      "category": "rings",
+      "price": 1400,
+      "image": "https://img.fantaskycdn.com/58107f892c2e47da9d6b77239d8189a1_900x.jpeg",
+      "description": "Rose gold modern ring",
+      "stock": 2
+    },
+    {
+      "id": "10",
+      "name": "Gold Hoop Earrings",
+      "category": "earrings",
+      "price": 900,
+      "image": "https://i.pinimg.com/736x/06/40/ed/0640edd678043b9be34edff21f9c0b15.jpg",
+      "description": "Large hoop earrings",
+      "stock": 10
+    },
+    {
+      "id": "11",
+      "name": "Diamond Necklace",
+      "category": "necklace",
+      "price": 60000,
+      "image": "https://i.pinimg.com/736x/e5/0b/a1/e50ba1b08ad0e85253b54172a39409a1.jpg",
+      "description": "Luxury diamond necklace",
+      "stock": 8
+    },
+    {
+      "id": "12",
+      "name": "Diamond Bracelet",
+      "category": "bracelets",
+      "price": 4500,
+      "image": "https://i.pinimg.com/736x/21/d1/36/21d1366da0e71e0b162227fd22ad375a.jpg",
+      "description": "Luxury diamond bracelet",
+      "stock": 8
+    },
+    {
+      "id": "13",
+      "name": "Minimal Gold Ring",
+      "category": "rings",
+      "price": 900,
+      "image": "https://i.pinimg.com/736x/09/26/2f/09262ff56e82dad098b7eba87068549a.jpg",
+      "description": "Simple daily wear ring",
+      "stock": 0
+    },
+    {
+      "id": "14",
+      "name": "Rose Gold Studs",
+      "category": "earrings",
+      "price": 700,
+      "image": "https://i.pinimg.com/736x/b4/0d/75/b40d75641819370e012b1926468a3524.jpg",
+      "description": "Rose gold studs",
+      "stock": 14
+    },
+    {
+      "id": "15",
+      "name": "Rose Gold Necklace",
+      "category": "necklace",
+      "price": 1800,
+      "image": "https://i.pinimg.com/736x/3b/78/ed/3b78ed4d39bbb11746a0cc94c67d89f3.jpg",
+      "description": "Rose gold pendant necklace",
+      "stock": 15
+    },
+    {
+      "id": "16",
+      "name": "Rose Gold Bracelet",
+      "category": "bracelets",
+      "price": 1600,
+      "image": "https://i.pinimg.com/736x/38/b5/71/38b5710080e21af7f0ac7ba80cf763c6.jpg",
+      "description": "Rose gold bracelet",
+      "stock": 8
+    },
+    {
+      "id": "17",
+      "name": "Ruby Ring",
+      "category": "rings",
+      "price": 3000,
+      "image": "https://i.pinimg.com/736x/bb/9e/3e/bb9e3e8219a412a0ee33596b3e6fc414.jpg",
+      "description": "Gold ring with ruby stone",
+      "stock": 6
+    },
+    {
+      "id": "18",
+      "name": "Ruby Earrings",
+      "category": "earrings",
+      "price": 1900,
+      "image": "https://img.fantaskycdn.com/69d287c463e5db5208f850b60eec5047_900x.jpeg",
+      "description": "Ruby stone earrings",
+      "stock": 12
+    },
+    {
+      "id": "19",
+      "name": "Ruby Necklace",
+      "category": "necklace",
+      "price": 3500,
+      "image": "https://i.pinimg.com/736x/f9/2e/93/f92e931edc91dc721ebc1ba89dcddfab.jpg",
+      "description": "Ruby stone necklace",
+      "stock": 6
+    },
+    {
+      "id": "20",
+      "name": "Ruby Bracelet",
+      "category": "bracelets",
+      "price": 2500,
+      "image": "https://i.pinimg.com/736x/19/55/0a/19550a91ca8e1fb5c95e3fce68565336.jpg",
+      "description": "Ruby stone bracelet",
+      "stock": 8
+    },
+    {
+      "id": "21",
+      "name": "Emerald Ring",
+      "category": "rings",
+      "price": 2800,
+      "image": "https://i.pinimg.com/736x/05/3f/94/053f949a8a8021fa7cd9b08362fdc50c.jpg",
+      "description": "Emerald center ring",
+      "stock": 6
+    },
+    {
+      "id": "22",
+      "name": "Emerald Earrings",
+      "category": "earrings",
+      "price": 2000,
+      "image": "https://i.pinimg.com/736x/06/be/0b/06be0b7c18987253661b67becdbeb699.jpg",
+      "description": "Emerald earrings",
+      "stock": 10
+    },
+    {
+      "id": "23",
+      "name": "Emerald Necklace",
+      "category": "necklace",
+      "price": 3300,
+      "image": "https://i.pinimg.com/736x/c1/b1/0c/c1b10c3054bbae7f727320e7167cd2bf.jpg",
+      "description": "Emerald necklace",
+      "stock": 10
+    },
+    {
+      "id": "24",
+      "name": "Emerald Bracelet",
+      "category": "bracelets",
+      "price": 2600,
+      "image": "https://i.pinimg.com/736x/c1/9b/c7/c19bc7e13c9e4e57d33061cc5c0cabae.jpg",
+      "description": "Emerald bracelet",
+      "stock": 9
+    },
+    {
+      "id": "25",
+      "name": "Infinity Ring",
+      "category": "rings",
+      "price": 1100,
+      "image": "https://i.pinimg.com/736x/c6/0f/ad/c60fad5710f100e01d89a5c934d7bcfd.jpg",
+      "description": "Infinity design ring",
+      "stock": 3
+    },
+    {
+      "id": "26",
+      "name": "Heart Earrings",
+      "category": "earrings",
+      "price": 1500,
+      "image": "https://i.pinimg.com/736x/99/54/c9/9954c99883ef4d1d39d87f53d3d202fe.jpg",
+      "description": "Heart design earrings",
+      "stock": 5
+    },
+    {
+      "id": "27",
+      "name": "Infinity Necklace",
+      "category": "necklace",
+      "price": 1300,
+      "image": "https://i.pinimg.com/736x/32/6e/58/326e58a8c3e21a322c0c38b01fe082d4.jpg",
+      "description": "Infinity symbol necklace",
+      "stock": 8
+    },
+    {
+      "id": "28",
+      "name": "Infinity Bracelet",
+      "category": "bracelets",
+      "price": 1100,
+      "image": "https://i.pinimg.com/736x/41/43/8a/41438a41ec4c709719b99874c90cf550.jpg",
+      "description": "Infinity design bracelet",
+      "stock": 4
+    },
+    {
+      "id": "29",
+      "name": "Heart Ring",
+      "category": "rings",
+      "price": 1300,
+      "image": "https://i.pinimg.com/736x/2e/ee/90/2eee90f04a2be73e3a178f6521d374fc.jpg",
+      "description": "Heart shaped gold ring",
+      "stock": 6
+    },
+    {
+      "id": "30",
+      "name": "Butterfly Earrings",
+      "category": "earrings",
+      "price": 2500,
+      "image": "https://i.pinimg.com/736x/ff/8e/be/ff8ebeb441ff6a914706cd8b04682290.jpg",
+      "description": "Butterfly style earrings",
+      "stock": 8
+    },
+    {
+      "id": "31",
+      "name": "Heart Pendant Necklace",
+      "category": "necklace",
+      "price": 1200,
+      "image": "https://i.pinimg.com/736x/20/2c/c3/202cc3f2870bc5b9e1165383c7f2d42d.jpg",
+      "description": "Heart pendant chain",
+      "stock": 4
+    },
+    {
+      "id": "32",
+      "name": "Charm Bracelet",
+      "category": "bracelets",
+      "price": 9000,
+      "image": "https://i.pinimg.com/736x/a8/db/59/a8db59ea93916764844ffd6cc1d3894c.jpg",
+      "description": "Cute charm bracelet",
+      "stock": 8
+    },
+    {
+      "id": "33",
+      "name": "Vintage Ring",
+      "category": "rings",
+      "price": 2000,
+      "image": "https://i.pinimg.com/736x/ce/2e/d4/ce2ed4da9aeeca13f0825683ed8f3ce5.jpg",
+      "description": "Antique style ring",
+      "stock": 10
+    },
+    {
+      "id": "34",
+      "name": "Luxury Diamond Drops",
+      "category": "earrings",
+      "price": 4000,
+      "image": "https://i.pinimg.com/736x/e3/c1/88/e3c188022383fcb559ee06a2b0440394.jpg",
+      "description": "Premium drop earrings",
+      "stock": 9
+    },
+    {
+      "id": "35",
+      "name": "Minimal Gold Necklace",
+      "category": "necklace",
+      "price": 4000,
+      "image": "https://i.pinimg.com/736x/e0/50/0e/e0500ea786c10eba2ae0d118ccce9bef.jpg",
+      "description": "Simple gold chain necklace",
+      "stock": 11
+    },
+    {
+      "id": "36",
+      "name": "Pearl Bracelet",
+      "category": "bracelets",
+      "price": 2000,
+      "image": "https://i.pinimg.com/736x/13/a7/79/13a7795b71e6accf923970faf76173f4.jpg",
+      "description": "White pearl bracelet",
+      "stock": 10
+    },
+    {
+      "id": "37",
+      "name": "Luxury Diamond Ring",
+      "category": "rings",
+      "price": 4500,
+      "image": "https://www.warasibe.com/cdn/shop/files/49483429f29a82cc9ad2faa3467888ab.jpg?v=1748145166",
+      "description": "Premium diamond ring",
+      "stock": 12
+    },
+    {
+      "id": "38",
+      "name": "Minimal Gold Earrings",
+      "category": "earrings",
+      "price": 1100,
+      "image": "https://i.pinimg.com/736x/b0/60/64/b060644772a4145f02f778ab3aeb9266.jpg",
+      "description": "Daily wear gold earrings",
+      "stock": 6
+    },
+    {
+      "id": "39",
+      "name": "Luxury Bridal Necklace",
+      "category": "necklace",
+      "price": 5100,
+      "image": "https://i.pinimg.com/736x/41/ac/1e/41ac1eb5cb86c847a0bb5e9eb57a8bbc.jpg",
+      "description": "Bridal heavy necklace",
+      "stock": 8
+    },
+    {
+      "id": "40",
+      "name": "Minimal Gold Bracelet",
+      "category": "bracelets",
+      "price": 7000,
+      "image": "https://i.pinimg.com/736x/4f/f7/68/4ff768f81bf4d7cdabb4d3f9e7cf756f.jpg",
+      "description": "Daily wear bracelet",
+      "stock": 7
+    },
+    {
+      "id": "58f5",
+      "name": "Gold Ring Classic",
+      "category": "rings",
+      "price": 1200,
+      "image": "https://i.pinimg.com/736x/7b/6e/e8/7b6ee8ac63548c1c8f4e80f33cb91b3c.jpg",
+      "description": "22k gold elegant ring",
+      "stock": 12
+    }
+  ],
+  "users": [
+    {
+      "id": "admin1",
+      "name": "Admin",
+      "email": "admin@gmail.com",
+      "password": "admin123",
+      "role": "admin",
+      "status": "active"
+    },
+    {
+      "id": "9ac2",
+      "name": "Kenza",
+      "email": "kenza@gmail.com",
+      "password": "1234",
+      "role": "user",
+      "orders": [],
+      "status": "active"
+    },
+    {
+      "id": "ecda",
+      "name": "alex",
+      "email": "alex@gmail.com",
+      "password": "alex",
+      "role": "user",
+      "status": "blocked",
+      "orders": []
+    },
+    {
+      "id": "b62b",
+      "name": "aiza",
+      "email": "aiza@gmail.com",
+      "password": "1234",
+      "role": "user",
+      "status": "blocked",
+      "orders": []
+    },
+    {
+      "id": "41a2",
+      "name": "yuaan",
+      "email": "yuaan@gmail.com",
+      "password": "1234",
+      "role": "user",
+      "status": "active",
+      "orders": []
+    },
+    {
+      "id": "8a5c",
+      "name": "saly",
+      "email": "saly@gmail.com",
+      "password": "1234",
+      "role": "user",
+      "status": "active",
+      "orders": []
+    },
+    {
+      "id": "7090",
+      "name": "Abcd",
+      "email": "abcd@gmail.com",
+      "password": "1234",
+      "role": "user",
+      "status": "blocked",
+      "orders": []
+    },
+    {
+      "id": "584a",
+      "name": "Dayyan",
+      "email": "dayyan@gmail.com",
+      "password": "1234",
+      "role": "user",
+      "status": "active",
+      "orders": []
+    }
+  ],
+  "orders": [
+    {
+      "id": "1772606502254",
+      "userId": "ecda",
+      "userName": "alex",
+      "userEmail": "alex@gmail.com",
+      "items": [
+        {
+          "id": "10",
+          "name": "Gold Hoop Earrings",
+          "category": "earrings",
+          "price": 900,
+          "image": "https://i.pinimg.com/736x/06/40/ed/0640edd678043b9be34edff21f9c0b15.jpg",
+          "description": "Large hoop earrings",
+          "qty": 1
+        }
+      ],
+      "total": 900,
+      "paymentMethod": "cod",
+      "paymentDetails": {
+        "upiId": "",
+        "cardNumber": "",
+        "cardName": "",
+        "expiry": "",
+        "cvv": ""
+      },
+      "status": "Paid",
+      "customer": {
+        "name": "alex",
+        "phone": "1234567891",
+        "address": "dfghj",
+        "city": "sdfgh"
+      },
+      "date": "2026-03-04"
+    },
+    {
+      "id": "1772607670510",
+      "userId": "ecda",
+      "userName": "alex",
+      "userEmail": "alex@gmail.com",
+      "items": [
+        {
+          "id": "2",
+          "name": "Diamond Earrings",
+          "category": "earrings",
+          "price": 2200,
+          "image": "https://i.pinimg.com/736x/20/bb/62/20bb62dc5774f26d994fc08bc49cb91d.jpg",
+          "description": "Classic diamond earrings",
+          "qty": 1
+        }
+      ],
+      "total": 2200,
+      "paymentMethod": "cod",
+      "paymentDetails": {
+        "upiId": "",
+        "cardNumber": "",
+        "cardName": "",
+        "expiry": "",
+        "cvv": ""
+      },
+      "status": "Delivered",
+      "customer": {
+        "name": "alex",
+        "phone": "1234567891",
+        "address": "dfghj",
+        "city": "sdfgh"
+      },
+      "date": "2026-03-04"
+    },
+    {
+      "id": "1772684238315",
+      "userId": "b62b",
+      "userName": "aiza",
+      "userEmail": "aiza@gmail.com",
+      "items": [
+        {
+          "id": "7",
+          "name": "Gold Chain Necklace",
+          "category": "necklace",
+          "price": 1500,
+          "image": "https://i.pinimg.com/736x/15/8b/51/158b5131a648a6b42e2d36262be4a755.jpg",
+          "description": "22k gold chain",
+          "qty": 2
+        },
+        {
+          "id": "8",
+          "name": "Gold Bracelet",
+          "category": "bracelets",
+          "price": 1800,
+          "image": "https://i.pinimg.com/736x/02/45/1e/02451e89696d9f3081ac3de6e8b12952.jpg",
+          "description": "22k gold bracelet",
+          "qty": 1
+        }
+      ],
+      "total": 4800,
+      "paymentMethod": "cod",
+      "paymentDetails": {
+        "upiId": "",
+        "cardNumber": "",
+        "cardName": "",
+        "expiry": "",
+        "cvv": ""
+      },
+      "status": "In Transit",
+      "customer": {
+        "name": "aiza",
+        "phone": "1234567889",
+        "address": "qwerty",
+        "city": "asdfg"
+      },
+      "date": "2026-03-05"
+    },
+    {
+      "id": "1772773201049",
+      "userId": "41a2",
+      "userName": "yuaan",
+      "userEmail": "yuaan@gmail.com",
+      "items": [
+        {
+          "id": "16",
+          "name": "Rose Gold Bracelet",
+          "category": "bracelets",
+          "price": 1600,
+          "image": "https://i.pinimg.com/736x/38/b5/71/38b5710080e21af7f0ac7ba80cf763c6.jpg",
+          "description": "Rose gold bracelet",
+          "qty": 1
+        },
+        {
+          "id": "17",
+          "name": "Ruby Ring",
+          "category": "rings",
+          "price": 3000,
+          "image": "https://i.pinimg.com/736x/bb/9e/3e/bb9e3e8219a412a0ee33596b3e6fc414.jpg",
+          "description": "Gold ring with ruby stone",
+          "qty": 1
+        }
+      ],
+      "total": 4600,
+      "paymentMethod": "cod",
+      "paymentDetails": {
+        "upiId": "",
+        "cardNumber": "",
+        "cardName": "",
+        "expiry": "",
+        "cvv": ""
+      },
+      "status": "Cancelled",
+      "customer": {
+        "name": "alex",
+        "phone": "1234567891",
+        "address": "dfghj",
+        "city": "sdfgh"
+      },
+      "date": "2026-03-06"
+    },
+    {
+      "id": "1772773312682",
+      "userId": null,
+      "userName": "Dayyan",
+      "userEmail": "dayyan@gmail.com",
+      "items": [
+        {
+          "name": "Gold Ring Classic",
+          "category": "rings",
+          "price": 1500,
+          "image": "https://i.pinimg.com/736x/7b/6e/e8/7b6ee8ac63548c1c8f4e80f33cb91b3c.jpg",
+          "description": "22k gold elegant ring",
+          "stock": 12,
+          "id": "1",
+          "qty": 4
+        },
+        {
+          "id": "2",
+          "name": "Diamond Earrings",
+          "category": "earrings",
+          "price": 2200,
+          "image": "https://i.pinimg.com/736x/20/bb/62/20bb62dc5774f26d994fc08bc49cb91d.jpg",
+          "description": "Classic diamond earrings",
+          "stock": 5,
+          "qty": 1
+        }
+      ],
+      "total": 8200,
+      "paymentMethod": "cod",
+      "paymentDetails": {
+        "upiId": "",
+        "cardNumber": "",
+        "cardName": "",
+        "expiry": "",
+        "cvv": ""
+      },
+      "status": "Delivered",
+      "customer": {
+        "name": "Dayyan",
+        "phone": "1234567891",
+        "address": "asdfg",
+        "city": "qwerty"
+      },
+      "date": "2026-03-06"
+    },
+    {
+      "id": "1772773403404",
+      "userId": "8a5c",
+      "userName": "saly",
+      "userEmail": "saly@gmail.com",
+      "items": [
+        {
+          "id": "10",
+          "name": "Gold Hoop Earrings",
+          "category": "earrings",
+          "price": 900,
+          "image": "https://i.pinimg.com/736x/06/40/ed/0640edd678043b9be34edff21f9c0b15.jpg",
+          "description": "Large hoop earrings",
+          "qty": 1
+        },
+        {
+          "id": "13",
+          "name": "Minimal Gold Ring",
+          "category": "rings",
+          "price": 900,
+          "image": "https://i.pinimg.com/736x/09/26/2f/09262ff56e82dad098b7eba87068549a.jpg",
+          "description": "Simple daily wear ring",
+          "qty": 1
+        },
+        {
+          "id": "14",
+          "name": "Rose Gold Studs",
+          "category": "earrings",
+          "price": 700,
+          "image": "https://i.pinimg.com/736x/b4/0d/75/b40d75641819370e012b1926468a3524.jpg",
+          "description": "Rose gold studs",
+          "qty": 1
+        }
+      ],
+      "total": 2500,
+      "paymentMethod": "upi",
+      "paymentDetails": {
+        "upiId": "kwnne@upi",
+        "cardNumber": "",
+        "cardName": "",
+        "expiry": "",
+        "cvv": ""
+      },
+      "status": "Delivered",
+      "customer": {
+        "name": "saly",
+        "phone": "1234567890",
+        "address": "asdfg",
+        "city": "asdfg"
+      },
+      "date": "2026-03-06"
+    },
+    {
+      "id": "1772810896650",
+      "userId": "b62b",
+      "userName": "aiza",
+      "userEmail": "aiza@gmail.com",
+      "items": [
+        {
+          "id": "19",
+          "name": "Ruby Necklace",
+          "category": "necklace",
+          "price": 3500,
+          "image": "https://i.pinimg.com/736x/f9/2e/93/f92e931edc91dc721ebc1ba89dcddfab.jpg",
+          "description": "Ruby stone necklace",
+          "stock": 6,
+          "qty": 5
+        },
+        {
+          "id": "10",
+          "name": "Gold Hoop Earrings",
+          "category": "earrings",
+          "price": 900,
+          "image": "https://i.pinimg.com/736x/06/40/ed/0640edd678043b9be34edff21f9c0b15.jpg",
+          "description": "Large hoop earrings",
+          "stock": 10,
+          "qty": 1
+        }
+      ],
+      "total": 18400,
+      "paymentMethod": "cod",
+      "paymentDetails": {
+        "upiId": "",
+        "cardNumber": "",
+        "cardName": "",
+        "expiry": "",
+        "cvv": ""
+      },
+      "status": "Processing",
+      "customer": {
+        "name": "saly",
+        "phone": "1234567890",
+        "address": "asdfg",
+        "city": "asdfg"
+      },
+      "date": "2026-03-06"
+    },
+    {
+      "id": "1773031078460",
+      "userId": "7090",
+      "userName": "Abcd",
+      "userEmail": "abcd@gmail.com",
+      "items": [
+        {
+          "id": "7",
+          "name": "Gold Chain Necklace",
+          "category": "necklace",
+          "price": 1500,
+          "image": "https://i.pinimg.com/736x/15/8b/51/158b5131a648a6b42e2d36262be4a755.jpg",
+          "description": "22k gold chain",
+          "stock": 2,
+          "qty": 1
+        },
+        {
+          "id": "13",
+          "name": "Minimal Gold Ring",
+          "category": "rings",
+          "price": 900,
+          "image": "https://i.pinimg.com/736x/09/26/2f/09262ff56e82dad098b7eba87068549a.jpg",
+          "description": "Simple daily wear ring",
+          "stock": 12,
+          "qty": 1
+        },
+        {
+          "id": "19",
+          "name": "Ruby Necklace",
+          "category": "necklace",
+          "price": 3500,
+          "image": "https://i.pinimg.com/736x/f9/2e/93/f92e931edc91dc721ebc1ba89dcddfab.jpg",
+          "description": "Ruby stone necklace",
+          "stock": 6,
+          "qty": 1
+        }
+      ],
+      "total": 5900,
+      "paymentMethod": "cod",
+      "paymentDetails": {
+        "upiId": "",
+        "cardNumber": "",
+        "cardName": "",
+        "expiry": "",
+        "cvv": ""
+      },
+      "status": "In Transit",
+      "customer": {
+        "name": "Abcd",
+        "phone": "1234567890",
+        "address": "abcdef",
+        "city": "ghijklmn"
+      },
+      "date": "2026-03-09"
+    },
+    {
+      "id": "1773035561578",
+      "userId": "admin1",
+      "userName": "Admin",
+      "userEmail": "admin@gmail.com",
+      "items": [
+        {
+          "id": "2",
+          "name": "Diamond Earrings",
+          "category": "earrings",
+          "price": 2200,
+          "image": "https://i.pinimg.com/736x/20/bb/62/20bb62dc5774f26d994fc08bc49cb91d.jpg",
+          "description": "Classic diamond earrings",
+          "stock": 5,
+          "qty": 1
+        }
+      ],
+      "total": 2200,
+      "paymentMethod": "cod",
+      "paymentDetails": {
+        "upiId": "",
+        "cardNumber": "",
+        "cardName": "",
+        "expiry": "",
+        "cvv": ""
+      },
+      "status": "Processing",
+      "customer": {
+        "name": "Abcd",
+        "phone": "1234567890",
+        "address": "abcdef",
+        "city": "ghijklmn"
+      },
+      "date": "2026-03-09"
+    },
+    {
+      "id": "1773036752380",
+      "userId": "b62b",
+      "userName": "aiza",
+      "userEmail": "aiza@gmail.com",
+      "items": [
+        {
+          "id": "2",
+          "name": "Diamond Earrings",
+          "category": "earrings",
+          "price": 2200,
+          "image": "https://i.pinimg.com/736x/20/bb/62/20bb62dc5774f26d994fc08bc49cb91d.jpg",
+          "description": "Classic diamond earrings",
+          "stock": 5,
+          "qty": 1
+        }
+      ],
+      "total": 2200,
+      "paymentMethod": "cod",
+      "paymentDetails": {
+        "upiId": "",
+        "cardNumber": "",
+        "cardName": "",
+        "expiry": "",
+        "cvv": ""
+      },
+      "status": "In Transit",
+      "customer": {
+        "name": "Abcd",
+        "phone": "1234567890",
+        "address": "abcdef",
+        "city": "ghijklmn"
+      },
+      "date": "2026-03-09"
+    },
+    {
+      "id": "1773037144687",
+      "userId": "8a5c",
+      "userName": "saly",
+      "userEmail": "saly@gmail.com",
+      "items": [
+        {
+          "id": "8",
+          "name": "Gold Bracelet",
+          "category": "bracelets",
+          "price": 1800,
+          "image": "https://i.pinimg.com/736x/02/45/1e/02451e89696d9f3081ac3de6e8b12952.jpg",
+          "description": "22k gold bracelet",
+          "stock": 7,
+          "qty": 1
+        }
+      ],
+      "total": 1800,
+      "paymentMethod": "cod",
+      "paymentDetails": {
+        "upiId": "",
+        "cardNumber": "",
+        "cardName": "",
+        "expiry": "",
+        "cvv": ""
+      },
+      "status": "Processing",
+      "customer": {
+        "name": "Abcd",
+        "phone": "1234567890",
+        "address": "abcdef",
+        "city": "ghijklmn"
+      },
+      "date": "2026-03-09"
+    },
+    {
+      "id": "1773045321032",
+      "userId": "584a",
+      "userName": "Dayyan",
+      "userEmail": "dayyan@gmail.com",
+      "items": [
+        {
+          "id": "40",
+          "name": "Minimal Gold Bracelet",
+          "category": "bracelets",
+          "price": 7000,
+          "image": "https://i.pinimg.com/736x/4f/f7/68/4ff768f81bf4d7cdabb4d3f9e7cf756f.jpg",
+          "description": "Daily wear bracelet",
+          "stock": 7,
+          "qty": 1
+        }
+      ],
+      "total": 7000,
+      "paymentMethod": "upi",
+      "paymentDetails": {
+        "upiId": "kwnne@upi",
+        "cardNumber": "",
+        "cardName": "",
+        "expiry": "",
+        "cvv": ""
+      },
+      "status": "Processing",
+      "customer": {
+        "name": "Dayyan",
+        "phone": "0987654321",
+        "address": "KKKLL",
+        "city": "KKKLL"
+      },
+      "date": "2026-03-09"
+    },
+    {
+      "id": "1773116440859",
+      "userId": "b62b",
+      "userName": "aiza",
+      "userEmail": "aiza@gmail.com",
+      "items": [
+        {
+          "id": "14",
+          "name": "Rose Gold Studs",
+          "category": "earrings",
+          "price": 700,
+          "image": "https://i.pinimg.com/736x/b4/0d/75/b40d75641819370e012b1926468a3524.jpg",
+          "description": "Rose gold studs",
+          "stock": 15,
+          "qty": 1
+        }
+      ],
+      "total": 700,
+      "paymentMethod": "cod",
+      "paymentDetails": {
+        "upiId": "",
+        "cardNumber": "",
+        "cardName": "",
+        "expiry": "",
+        "cvv": ""
+      },
+      "status": "Delivered",
+      "customer": {
+        "name": "Dayyan",
+        "phone": "1234567891",
+        "address": "asdfg",
+        "city": "qwerty"
+      },
+      "date": "2026-03-10"
+    },
+    {
+      "id": "1779442805720",
+      "userId": "admin1",
+      "userName": "Admin",
+      "userEmail": "admin@gmail.com",
+      "items": [
+        {
+          "id": "2",
+          "name": "Diamond Earrings",
+          "category": "earrings",
+          "price": 2200,
+          "image": "https://i.pinimg.com/736x/20/bb/62/20bb62dc5774f26d994fc08bc49cb91d.jpg",
+          "description": "Classic diamond earrings",
+          "stock": 4,
+          "qty": 4
+        },
+        {
+          "id": "5",
+          "name": "Diamond Ring Shine",
+          "category": "rings",
+          "price": 2500,
+          "image": "https://i.pinimg.com/736x/f6/88/a6/f688a6ac9456a99bcd94b4bb9c534245.jpg",
+          "description": "Diamond studded ring",
+          "stock": 7,
+          "qty": 1
+        }
+      ],
+      "total": 11300,
+      "paymentMethod": "cod",
+      "paymentDetails": {
+        "upiId": "",
+        "cardNumber": "",
+        "cardName": "",
+        "expiry": "",
+        "cvv": ""
+      },
+      "status": "Paid",
+      "customer": {
+        "name": "Kenza",
+        "phone": "0123456789",
+        "address": "01234567890",
+        "city": "sdfgh"
+      },
+      "date": "2026-05-22"
+    }
+  ]
+}

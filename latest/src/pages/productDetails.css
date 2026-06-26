@@ -1,0 +1,83 @@
+.product-details {
+  padding: 50px;
+  display: flex;
+  gap: 50px;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+.pd-image img {
+  width: 250px;
+  border-radius: 12px;
+  /* box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); */
+}
+
+.pd-info {
+    font-family: "Segoe UI", sans-serif;
+    color: #6b4f3b;
+  max-width: 500px;
+}
+
+.pd-price {
+  color: #b08968;
+  margin: 10px 0;
+}
+
+.pd-description {
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.pd-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.btn-cart,
+.btn-wishlist,
+.btn-buy {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+.btn-cart {
+  background-color: #b08968;
+  color: white;
+}
+
+.btn-cart:hover {
+  background-color: #9c6644;
+}
+
+.btn-wishlist {
+  background-color: #c59d5f;
+  color: white;
+}
+
+.btn-wishlist:hover {
+  background-color: #a98467;
+}
+
+.pd-status {
+  padding: 50px;
+}
+
+.pd-error {
+  padding: 50px;
+  color: red;
+}
+
+
+.btn-buy {
+  background: #c59d5f;
+  color: white;
+  /* margin-left: 10px; */
+}
+
+.btn-buy:hover {
+  background: #b08968;
+}
